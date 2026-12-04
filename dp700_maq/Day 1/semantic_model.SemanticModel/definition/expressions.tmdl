@@ -1,0 +1,9 @@
+expression 'DirectLake - Lakehouse_700' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/8d18ed3d-8e08-43f9-a92e-9fb7f58a02e1/d223c061-b460-4937-8abd-1176bb61a833", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: f1795c53-3a62-440a-82a5-ffe43ea9bfec
+
+	annotation PBI_IncludeFutureArtifacts = False
+

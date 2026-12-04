@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "Warehouse_security_demo",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "07460920-67a8-9c0e-404d-f07e6daaa8f9"
+  }
+}
